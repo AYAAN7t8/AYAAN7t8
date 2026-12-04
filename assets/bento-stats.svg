@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="GitHub stats for AYAAN7t8">
+  <title>GitHub stats for AYAAN7t8</title>
+  <style>
+    .card{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    .glow{animation:glow 3.6s ease-in-out infinite}
+    @keyframes glow{0%,100%{stroke-opacity:.06}50%{stroke-opacity:.55}}
+    </style>
+  <g transform="translate(0 5)">
+    <g class="card" style="animation-delay:0.00s">
+      <rect x=".5" y=".5" width="234" height="139" rx="14" fill="#101214" stroke="#1F2421"/>
+      <rect class="glow" x=".5" y=".5" width="234" height="139" rx="14" fill="none" stroke="#CCFF00" style="animation-delay:0.00s"/>
+      <rect x="22" y="22" width="44" height="44" rx="12" fill="#CCFF00"/>
+      <g transform="translate(32 32)" fill="none" stroke="#050505" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V5a2 2 0 0 1 2-2h12v14H7a2 2 0 0 0-2 2zm0 0a2 2 0 0 0 2 2h12v-3"/></g>
+      <circle cx="210" cy="30" r="3" fill="#22D3EE"><animate attributeName="opacity" values="1;.2;1" dur="2.0s" repeatCount="indefinite"/></circle>
+      <text x="22" y="108" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="800" fill="#F8FAFC">9</text>
+      <text x="22" y="128" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#94A3B8">REPOSITORIES</text>
+    </g>
+  </g>
+  <g transform="translate(255 5)">
+    <g class="card" style="animation-delay:0.18s">
+      <rect x=".5" y=".5" width="234" height="139" rx="14" fill="#101214" stroke="#1F2421"/>
+      <rect class="glow" x=".5" y=".5" width="234" height="139" rx="14" fill="none" stroke="#CCFF00" style="animation-delay:0.18s"/>
+      <rect x="22" y="22" width="44" height="44" rx="12" fill="#22D3EE"/>
+      <g transform="translate(32 32)" fill="none" stroke="#050505" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2.5 14.9 8.8 21.8 9.6 16.7 14.3 18.1 21.1 12 17.7 5.9 21.1 7.3 14.3 2.2 9.6 9.1 8.8"/></g>
+      <circle cx="210" cy="30" r="3" fill="#CCFF00"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="22" y="108" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="800" fill="#F8FAFC">0</text>
+      <text x="22" y="128" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#94A3B8">TOTAL STARS</text>
+    </g>
+  </g>
+  <g transform="translate(510 5)">
+    <g class="card" style="animation-delay:0.36s">
+      <rect x=".5" y=".5" width="234" height="139" rx="14" fill="#101214" stroke="#1F2421"/>
+      <rect class="glow" x=".5" y=".5" width="234" height="139" rx="14" fill="none" stroke="#CCFF00" style="animation-delay:0.36s"/>
+      <rect x="22" y="22" width="44" height="44" rx="12" fill="#CCFF00"/>
+      <g transform="translate(32 32)" fill="none" stroke="#050505" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17.5 14c2.6.2 4.5 2 4.5 5"/></g>
+      <circle cx="210" cy="30" r="3" fill="#22D3EE"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
+      <text x="22" y="108" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="800" fill="#F8FAFC">0</text>
+      <text x="22" y="128" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#94A3B8">FOLLOWERS</text>
+    </g>
+  </g>
+  <g transform="translate(765 5)">
+    <g class="card" style="animation-delay:0.54s">
+      <rect x=".5" y=".5" width="234" height="139" rx="14" fill="#101214" stroke="#1F2421"/>
+      <rect class="glow" x=".5" y=".5" width="234" height="139" rx="14" fill="none" stroke="#CCFF00" style="animation-delay:0.54s"/>
+      <rect x="22" y="22" width="44" height="44" rx="12" fill="#22D3EE"/>
+      <g transform="translate(32 32)" fill="none" stroke="#050505" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="4"/><path d="M3 21c0-4 3-7 7-7s7 3 7 7"/><path d="M19 5v6M16 8h6"/></g>
+      <circle cx="210" cy="30" r="3" fill="#CCFF00"><animate attributeName="opacity" values="1;.2;1" dur="3.2s" repeatCount="indefinite"/></circle>
+      <text x="22" y="108" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="800" fill="#F8FAFC">0</text>
+      <text x="22" y="128" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#94A3B8">FOLLOWING</text>
+    </g>
+  </g>
+</svg>

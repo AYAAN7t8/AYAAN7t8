@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="72" viewBox="0 0 320 72" role="img" aria-label="Follow @ayaaninframes on Instagram">
+  <title>Follow @ayaaninframes on Instagram</title>
+  <defs>
+    <clipPath id="pill"><rect x="10" y="8" width="300" height="56" rx="28"/></clipPath>
+    <linearGradient id="shine" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="8" width="300" height="56" rx="28" fill="none" stroke="#CCFF00" stroke-width="2">
+    <animate attributeName="x" values="10;3" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="8;1" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="width" values="300;314" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="height" values="56;70" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="rx" values="28;35" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".7;0" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="10" y="8" width="300" height="56" rx="28" fill="#CCFF00"/>
+  <g clip-path="url(#pill)">
+    <rect x="-80" y="8" width="70" height="56" fill="url(#shine)" transform="skewX(-20)">
+      <animate attributeName="x" values="-80;380" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g transform="translate(34 24)" fill="none" stroke="#050505" stroke-width="2.2" stroke-linecap="round">
+    <rect x="1" y="1" width="22" height="22" rx="6.5"/><circle cx="12" cy="12" r="5"/>
+    <circle cx="18.2" cy="5.8" r="1" fill="#050505" stroke="none"/>
+  </g>
+  <text x="70" y="42" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="800" letter-spacing=".3" fill="#050505">FOLLOW @AYAANINFRAMES</text>
+  <g fill="none" stroke="#050505" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M276 36h14M284 29l7 7-7 7">
+      <animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

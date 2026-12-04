@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Featured projects: VisaBits-Consultants and AIF-Web-Scrapper">
+  <title>Featured projects: VisaBits-Consultants and AIF-Web-Scrapper</title>
+  <style>
+    .card{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    .glow{animation:glow 3.6s ease-in-out infinite}
+    @keyframes glow{0%,100%{stroke-opacity:.08}50%{stroke-opacity:.6}}
+    </style>
+  <g transform="translate(0 5)">
+    <g class="card" style="animation-delay:0.00s">
+      <rect x=".5" y=".5" width="489" height="209" rx="14" fill="#101214" stroke="#1F2421"/>
+      <rect class="glow" x=".5" y=".5" width="489" height="209" rx="14" fill="none" stroke="#CCFF00" style="animation-delay:0.00s"/>
+      <rect x="24" y="24" width="44" height="44" rx="12" fill="#CCFF00"/>
+      <g transform="translate(34 34)" fill="none" stroke="#050505" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></g>
+      <text x="82" y="43" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">VisaBits-Consultants</text>
+      <text x="82" y="61" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1" fill="#94A3B8">AYAAN7t8 / PUBLIC</text>
+      <circle cx="462" cy="34" r="3.2" fill="#22D3EE"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></circle>
+      <text x="24" y="108" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#94A3B8">Visa consultancy web platform - client-facing services,</text><text x="24" y="128" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#94A3B8">enquiry flows and a clean consultant experience built in</text><text x="24" y="148" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#94A3B8">TypeScript.</text>
+      <rect x="24" y="162" width="442" height="1" fill="#1F2421"/>
+      <rect x="24" y="161" width="60" height="3" rx="1.5" fill="#CCFF00">
+        <animate attributeName="x" values="24;406;24" dur="5s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="30" cy="187" r="5" fill="#3178C6"/>
+      <text x="42" y="192" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">TypeScript</text>
+      <g transform="translate(150 175) scale(.95)" fill="none" stroke="#CCFF00" stroke-width="2" stroke-linejoin="round"><polygon points="12 2.5 14.9 8.8 21.8 9.6 16.7 14.3 18.1 21.1 12 17.7 5.9 21.1 7.3 14.3 2.2 9.6 9.1 8.8"/></g>
+      <text x="177" y="192" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#F8FAFC">0</text>
+      <g transform="translate(222 175) scale(.95)" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="12" cy="19" r="2.5"/><path d="M6 7.5v2a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3v-2M12 12.5v4"/></g>
+      <text x="249" y="192" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#F8FAFC">0</text>
+      <text x="466" y="192" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#94A3B8">PUSHED JUL 22, 2026</text>
+    </g>
+  </g>
+  <g transform="translate(510 5)">
+    <g class="card" style="animation-delay:0.25s">
+      <rect x=".5" y=".5" width="489" height="209" rx="14" fill="#101214" stroke="#1F2421"/>
+      <rect class="glow" x=".5" y=".5" width="489" height="209" rx="14" fill="none" stroke="#CCFF00" style="animation-delay:0.25s"/>
+      <rect x="24" y="24" width="44" height="44" rx="12" fill="#CCFF00"/>
+      <g transform="translate(34 34)" fill="none" stroke="#050505" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></g>
+      <text x="82" y="43" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">AIF-Web-Scrapper</text>
+      <text x="82" y="61" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1" fill="#94A3B8">AYAAN7t8 / PUBLIC</text>
+      <circle cx="462" cy="34" r="3.2" fill="#22D3EE"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
+      <text x="24" y="108" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#94A3B8">Sieve - a browser-based web scraper with a built-in proxy.</text><text x="24" y="128" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#94A3B8">Point it at a page, pick your targets, export clean data.</text>
+      <rect x="24" y="162" width="442" height="1" fill="#1F2421"/>
+      <rect x="24" y="161" width="60" height="3" rx="1.5" fill="#CCFF00">
+        <animate attributeName="x" values="24;406;24" dur="6s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="30" cy="187" r="5" fill="#F1E05A"/>
+      <text x="42" y="192" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">JavaScript</text>
+      <g transform="translate(150 175) scale(.95)" fill="none" stroke="#CCFF00" stroke-width="2" stroke-linejoin="round"><polygon points="12 2.5 14.9 8.8 21.8 9.6 16.7 14.3 18.1 21.1 12 17.7 5.9 21.1 7.3 14.3 2.2 9.6 9.1 8.8"/></g>
+      <text x="177" y="192" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#F8FAFC">0</text>
+      <g transform="translate(222 175) scale(.95)" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="12" cy="19" r="2.5"/><path d="M6 7.5v2a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3v-2M12 12.5v4"/></g>
+      <text x="249" y="192" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#F8FAFC">0</text>
+      <text x="466" y="192" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#94A3B8">PUSHED NOV 12, 2026</text>
+    </g>
+  </g>
+</svg>
