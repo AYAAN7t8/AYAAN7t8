@@ -1,0 +1,67 @@
+name: Generate Profile Assets
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # daily at 00:00 UTC
+  workflow_dispatch: # manual "Run workflow" button
+  push:
+    paths:
+      - "scripts/generate_svgs.py"
+      - ".github/workflows/main.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build bento, snake & 3D skyline
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 1) Hero, typing, CTA, bento stats, featured projects  ->  ./assets/*.svg
+      - name: Generate bento SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_svgs.py
+
+      # 2) Volt-lime contribution snake  ->  ./dist/*.svg
+      - name: Generate volt-lime contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#CCFF00&color_dots=#16181D,#283610,#4D7C0F,#84CC16,#CCFF00
+            dist/github-snake-dark.svg?color_snake=#CCFF00&color_dots=#16181D,#283610,#4D7C0F,#84CC16,#CCFF00
+
+      # 3) 3D isometric skyline  ->  ./profile-3d-contrib/*.svg
+      - name: Generate 3D contribution skyline
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      # 4) Commit everything that changed
+      - name: Commit & push generated files
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets dist profile-3d-contrib
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit -m "chore: refresh profile assets [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
