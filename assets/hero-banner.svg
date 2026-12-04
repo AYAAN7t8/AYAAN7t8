@@ -38,23 +38,7 @@
   </g>
   <rect class="edge" x="8" y="8" width="984" height="264" rx="14" fill="none" stroke="#CCFF00"/>
 
-  <!-- energy rings -->
-  <rect x="86" y="76" width="128" height="128" rx="28" fill="none" stroke="#CCFF00" stroke-width="2">
-    <animate attributeName="x" values="86;60" dur="2.6s" repeatCount="indefinite"/>
-    <animate attributeName="y" values="76;50" dur="2.6s" repeatCount="indefinite"/>
-    <animate attributeName="width" values="128;180" dur="2.6s" repeatCount="indefinite"/>
-    <animate attributeName="height" values="128;180" dur="2.6s" repeatCount="indefinite"/>
-    <animate attributeName="rx" values="28;40" dur="2.6s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values=".7;0" dur="2.6s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="86" y="76" width="128" height="128" rx="28" fill="none" stroke="#CCFF00" stroke-width="1.5">
-    <animate attributeName="x" values="86;60" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
-    <animate attributeName="y" values="76;50" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
-    <animate attributeName="width" values="128;180" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
-    <animate attributeName="height" values="128;180" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
-    <animate attributeName="rx" values="28;40" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values=".5;0" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
-  </rect>
+  
 
   <!-- badge + monogram -->
   <rect x="86" y="76" width="128" height="128" rx="28" fill="#CCFF00"/>
