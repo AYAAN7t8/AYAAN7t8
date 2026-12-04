@@ -21,8 +21,7 @@
     .d1{animation-delay:.15s}.d2{animation-delay:.35s}.d3{animation-delay:.55s}.d4{animation-delay:.75s}
     .edge{animation:edge 3.6s ease-in-out infinite}
     @keyframes edge{0%,100%{stroke-opacity:.12}50%{stroke-opacity:.7}}
-    .logo-glow{filter:drop-shadow(0 0 6px rgba(204,255,0,.35))}
-  </style>
+    </style>
 
   <rect width="1000" height="280" rx="18" fill="#070809"/>
   <rect x="8" y="8" width="984" height="264" rx="14" fill="#101214" stroke="#1F2421"/>
@@ -39,41 +38,11 @@
   </g>
   <rect class="edge" x="8" y="8" width="984" height="264" rx="14" fill="none" stroke="#CCFF00"/>
 
-  <!-- badge + leaf logo -->
+  
+
+  <!-- badge + monogram -->
   <rect x="86" y="76" width="128" height="128" rx="28" fill="#CCFF00"/>
-  <g transform="translate(86 76) scale(1.28)" class="logo-glow">
-    <!-- Leaf glyph: central stem + 4 curved leaves -->
-    <g fill="none" stroke="#050505" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round">
-      <!-- central stem -->
-      <path d="M50 105 V40"/>
-      <!-- upper-left leaf -->
-      <path d="M50 52 C50 38 38 28 18 28"/>
-      <!-- upper-right leaf -->
-      <path d="M50 52 C50 38 62 28 82 28"/>
-      <!-- lower-left leaf -->
-      <path d="M50 78 C36 78 26 70 22 54"/>
-      <!-- lower-right leaf -->
-      <path d="M50 78 C64 78 74 70 78 54"/>
-    </g>
-    <!-- animated neon sweep strokes -->
-    <g fill="none" stroke="#CCFF00" stroke-width="3.2" stroke-linecap="butt" stroke-dasharray="26 200">
-      <path d="M50 105 V40" pathLength="100" stroke-dashoffset="26">
-        <animate attributeName="stroke-dashoffset" values="26;26;-110;-110" keyTimes="0;0.02;0.4;1" dur="3.2s" repeatCount="indefinite"/>
-      </path>
-      <path d="M50 52 C50 38 38 28 18 28" pathLength="100" stroke-dashoffset="26">
-        <animate attributeName="stroke-dashoffset" values="26;26;-110;-110" keyTimes="0;0.4;0.8;1" dur="3.2s" repeatCount="indefinite"/>
-      </path>
-      <path d="M50 52 C50 38 62 28 82 28" pathLength="100" stroke-dashoffset="26">
-        <animate attributeName="stroke-dashoffset" values="26;26;-110;-110" keyTimes="0;0.4;0.8;1" dur="3.2s" repeatCount="indefinite"/>
-      </path>
-      <path d="M50 78 C36 78 26 70 22 54" pathLength="100" stroke-dashoffset="26">
-        <animate attributeName="stroke-dashoffset" values="26;26;-110;-110" keyTimes="0;0.16;0.56;1" dur="3.2s" repeatCount="indefinite"/>
-      </path>
-      <path d="M50 78 C64 78 74 70 78 54" pathLength="100" stroke-dashoffset="26">
-        <animate attributeName="stroke-dashoffset" values="26;26;-110;-110" keyTimes="0;0.16;0.56;1" dur="3.2s" repeatCount="indefinite"/>
-      </path>
-    </g>
-  </g>
+  <g transform="translate(92.50 73.30) scale(1.15)"><path d="M50 90 V46" fill="none" stroke="#050505" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 46 C50 32 40 26 20 26" fill="none" stroke="#050505" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 46 C50 32 60 26 80 26" fill="none" stroke="#050505" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 72 C38 72 30 66 28 52" fill="none" stroke="#050505" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 72 C62 72 70 66 72 52" fill="none" stroke="#050505" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 90 V46" pathLength="100" fill="none" stroke="#CCFF00" stroke-width="3.2" stroke-linecap="butt" stroke-dasharray="22 200" stroke-dashoffset="26"><animate attributeName="stroke-dashoffset" values="26;26;-110;-110" keyTimes="0;0.02;0.4;1" dur="3.2s" repeatCount="indefinite"/></path><path d="M50 46 C50 32 40 26 20 26" pathLength="100" fill="none" stroke="#CCFF00" stroke-width="3.2" stroke-linecap="butt" stroke-dasharray="22 200" stroke-dashoffset="26"><animate attributeName="stroke-dashoffset" values="26;26;-110;-110" keyTimes="0;0.4;0.8;1" dur="3.2s" repeatCount="indefinite"/></path><path d="M50 46 C50 32 60 26 80 26" pathLength="100" fill="none" stroke="#CCFF00" stroke-width="3.2" stroke-linecap="butt" stroke-dasharray="22 200" stroke-dashoffset="26"><animate attributeName="stroke-dashoffset" values="26;26;-110;-110" keyTimes="0;0.4;0.8;1" dur="3.2s" repeatCount="indefinite"/></path><path d="M50 72 C38 72 30 66 28 52" pathLength="100" fill="none" stroke="#CCFF00" stroke-width="3.2" stroke-linecap="butt" stroke-dasharray="22 200" stroke-dashoffset="26"><animate attributeName="stroke-dashoffset" values="26;26;-110;-110" keyTimes="0;0.16;0.56;1" dur="3.2s" repeatCount="indefinite"/></path><path d="M50 72 C62 72 70 66 72 52" pathLength="100" fill="none" stroke="#CCFF00" stroke-width="3.2" stroke-linecap="butt" stroke-dasharray="22 200" stroke-dashoffset="26"><animate attributeName="stroke-dashoffset" values="26;26;-110;-110" keyTimes="0;0.16;0.56;1" dur="3.2s" repeatCount="indefinite"/></path></g>
 
   <!-- copy -->
   <g class="fade d1"><circle cx="276" cy="92" r="4" fill="#22D3EE"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
@@ -83,21 +52,7 @@
   <g class="fade d4"><text x="270" y="242" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">Full-Stack Dev  ·  Web Automation  ·  Prompt Engineering</text></g>
 
   <!-- decorative bento tiles -->
-  <rect x="790" y="96" width="34" height="34" rx="9" fill="#CCFF00" stroke="none"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.0s" begin="0.00s" repeatCount="indefinite"/></rect>
-  <rect x="834" y="96" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="5.0s" begin="1.75s" repeatCount="indefinite"/></rect>
-  <rect x="878" y="96" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="4.6s" begin="1.40s" repeatCount="indefinite"/></rect>
-  <rect x="922" y="96" width="34" height="34" rx="9" fill="#22D3EE" stroke="none"><animate attributeName="opacity" values="0.25;1;0.25" dur="4.2s" begin="1.05s" repeatCount="indefinite"/></rect>
-  <rect x="790" y="140" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.4s" begin="0.35s" repeatCount="indefinite"/></rect>
-  <rect x="834" y="140" width="34" height="34" rx="9" fill="#CCFF00" stroke="none"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.0s" begin="0.00s" repeatCount="indefinite"/></rect>
-  <rect x="878" y="140" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="5.0s" begin="1.75s" repeatCount="indefinite"/></rect>
-  <rect x="922" y="140" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="4.6s" begin="1.40s" repeatCount="indefinite"/></rect>
-  <rect x="790" y="184" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.8s" begin="0.70s" repeatCount="indefinite"/></rect>
-  <rect x="834" y="184" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.4s" begin="0.35s" repeatCount="indefinite"/></rect>
-  <rect x="878" y="184" width="34" height="34" rx="9" fill="#CCFF00" stroke="none"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.0s" begin="0.00s" repeatCount="indefinite"/></rect>
-  <rect x="922" y="184" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="5.0s" begin="1.75s" repeatCount="indefinite"/></rect>
-  <circle cx="740" cy="70" r="2.4" fill="#22D3EE"><animate attributeName="cy" values="70;60;70" dur="3.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;1;0.3" dur="3.1s" repeatCount="indefinite"/></circle>
-  <circle cx="968" cy="150" r="2.4" fill="#22D3EE"><animate attributeName="cy" values="150;140;150" dur="4.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;1;0.3" dur="4.2s" repeatCount="indefinite"/></circle>
-  <circle cx="760" cy="236" r="2.4" fill="#22D3EE"><animate attributeName="cy" values="236;226;236" dur="3.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;1;0.3" dur="3.7s" repeatCount="indefinite"/></circle>
-  <circle cx="700" cy="120" r="2.4" fill="#22D3EE"><animate attributeName="cy" values="120;110;120" dur="5.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;1;0.3" dur="5.0s" repeatCount="indefinite"/></circle>
+  <rect x="790" y="96" width="34" height="34" rx="9" fill="#CCFF00" stroke="none"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.0s" begin="0.00s" repeatCount="indefinite"/></rect><rect x="834" y="96" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="5.0s" begin="1.75s" repeatCount="indefinite"/></rect><rect x="878" y="96" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="4.6s" begin="1.40s" repeatCount="indefinite"/></rect><rect x="922" y="96" width="34" height="34" rx="9" fill="#22D3EE" stroke="none"><animate attributeName="opacity" values="0.25;1;0.25" dur="4.2s" begin="1.05s" repeatCount="indefinite"/></rect><rect x="790" y="140" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.4s" begin="0.35s" repeatCount="indefinite"/></rect><rect x="834" y="140" width="34" height="34" rx="9" fill="#CCFF00" stroke="none"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.0s" begin="0.00s" repeatCount="indefinite"/></rect><rect x="878" y="140" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="5.0s" begin="1.75s" repeatCount="indefinite"/></rect><rect x="922" y="140" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="4.6s" begin="1.40s" repeatCount="indefinite"/></rect><rect x="790" y="184" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.8s" begin="0.70s" repeatCount="indefinite"/></rect><rect x="834" y="184" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.4s" begin="0.35s" repeatCount="indefinite"/></rect><rect x="878" y="184" width="34" height="34" rx="9" fill="#CCFF00" stroke="none"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.0s" begin="0.00s" repeatCount="indefinite"/></rect><rect x="922" y="184" width="34" height="34" rx="9" fill="#16181D" stroke="#1F2421"><animate attributeName="opacity" values="0.55;1;0.55" dur="5.0s" begin="1.75s" repeatCount="indefinite"/></rect>
+  <circle cx="740" cy="70" r="2.4" fill="#22D3EE"><animate attributeName="cy" values="70;60;70" dur="3.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;1;0.3" dur="3.1s" repeatCount="indefinite"/></circle><circle cx="968" cy="150" r="2.4" fill="#22D3EE"><animate attributeName="cy" values="150;140;150" dur="4.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;1;0.3" dur="4.2s" repeatCount="indefinite"/></circle><circle cx="760" cy="236" r="2.4" fill="#22D3EE"><animate attributeName="cy" values="236;226;236" dur="3.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;1;0.3" dur="3.7s" repeatCount="indefinite"/></circle><circle cx="700" cy="120" r="2.4" fill="#22D3EE"><animate attributeName="cy" values="120;110;120" dur="5.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;1;0.3" dur="5.0s" repeatCount="indefinite"/></circle>
   <text x="972" y="258" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1" fill="#94A3B8" opacity=".6">SYNCED 2026-12-04 15:35 UTC</text>
 </svg>
